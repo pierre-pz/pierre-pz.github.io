@@ -51,7 +51,7 @@
         const art = section.querySelector('.cr-art');
         const cards = Array.from(section.querySelectorAll('.cr-card'));
         const byID = new Map(data.map(item => [item.id, item]));
-        let pinned = null, transient = null, scrolled = 'ontario', frame = 0, visible = false;
+        let pinned = null, transient = null, scrolled = cards[0].dataset.id, frame = 0, visible = false;
         const y = value => 38 + (upper - value) / range * 866;
         const ribbonX = pos => 500 + 18 * Math.sin(pos / 137) - 13 * Math.cos(pos / 76);
         const pathBetween = (from, to, offset = 0) => {

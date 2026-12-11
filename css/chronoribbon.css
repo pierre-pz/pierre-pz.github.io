@@ -61,7 +61,7 @@
       #experience.cr .cr-segment[data-kind="education"].is-active .cr-connector { stroke: var(--cx-edu); }
       #experience.cr .cr-list { list-style: none; padding: 0; margin: 0; }
       #experience.cr .cr-item { position: absolute; width: 36%; left: 0; top: var(--top); }
-      #experience.cr .cr-item:nth-child(odd) { left: auto; right: 0; }
+      #experience.cr .cr-item:nth-child(even) { left: auto; right: 0; }
       #experience.cr .cr-card { width: 100%; text-align: left; position: relative; padding: 1.4rem 1.5rem; border: 1px solid #ffffff14; background: linear-gradient(135deg, #1d2026, #15171d); border-radius: 4px 18px 18px 18px; transition: border-color 240ms, background 240ms, box-shadow 240ms; }
       #experience.cr .cr-item[data-kind="education"] .cr-card { border-radius: 18px 4px 18px 18px; }
       #experience.cr .cr-card::before { content: ''; display: block; position: absolute; top: 1.7rem; left: -4px; width: 7px; height: 7px; background: var(--accent); border-radius: 50%; }
@@ -85,7 +85,7 @@
         #experience.cr .cr-stage { height: auto; margin-top: .5rem; }
         #experience.cr .cr-art { display: block; width: 30px; }
         #experience.cr .cr-list { position: relative; padding-left: 32px; }
-        #experience.cr .cr-item, #experience.cr .cr-item:nth-child(odd) { position: relative; top: auto; left: auto; right: auto; width: 100%; padding: 0 0 .65rem; }
+        #experience.cr .cr-item, #experience.cr .cr-item:nth-child(even) { position: relative; top: auto; left: auto; right: auto; width: 100%; padding: 0 0 .65rem; }
         #experience.cr .cr-card { padding: 1rem; border-radius: 3px 14px 14px 14px; }
         #experience.cr .cr-card::before { display: none; }
         #experience.cr .cr-item[data-kind="education"] .cr-card::before { width: 8px; height: 8px; }
